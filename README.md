@@ -218,10 +218,3 @@ These can be loaded later without retraining.
 - Add PDF/DOCX resume upload support
 - Improve preprocessing with lemmatization and stemming
 
----
-
-## 👨‍💻 Author
-
-**Vasu Mittal**
-
-If you found this project helpful, consider giving it a ⭐ on GitHub.
